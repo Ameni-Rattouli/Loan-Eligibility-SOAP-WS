@@ -1,8 +1,8 @@
-\# Loan Eligibility SOAP Web Service
+# Loan Eligibility SOAP Web Service
 
 
 
-\## Project Description
+## Project Description
 
 
 
@@ -14,7 +14,7 @@ It allows users to evaluate loan applications, simulate loan repayments, consult
 
 
 
-\## Features
+## Features
 
 
 
@@ -36,7 +36,7 @@ It allows users to evaluate loan applications, simulate loan repayments, consult
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
@@ -59,7 +59,7 @@ It allows users to evaluate loan applications, simulate loan repayments, consult
 \- SoapUI
 
 
-\## SOAP Operations
+## SOAP Operations
 
 
 
@@ -73,7 +73,7 @@ It allows users to evaluate loan applications, simulate loan repayments, consult
 
 
 
-\## Testing
+## Testing
 
 
 
